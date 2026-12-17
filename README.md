@@ -75,10 +75,10 @@ flask --app app run --debug
 As configurações são lidas de variáveis de ambiente e do arquivo `.env` na
 raiz do projeto. Consulte [.env.example](.env.example).
 
-| Variável | Padrão | Descrição |
-| --- | --- | --- |
+| Variável          | Padrão      | Descrição                                                                                          |
+| ----------------- | ----------- | -------------------------------------------------------------------------------------------------- |
 | `DOWNLOAD_FOLDER` | `downloads` | Diretório para arquivos concluídos. Caminhos relativos são resolvidos a partir da raiz do projeto. |
-| `SECRET_KEY` | vazio | Chave de configuração do Flask, disponível para recursos que precisem de sessões. |
+| `SECRET_KEY`      | vazio       | Chave de configuração do Flask, disponível para recursos que precisem de sessões.                  |
 
 O fluxo atual não requer credenciais OAuth do Spotify ou do Google. Metadados
 do Spotify são consultados por meio do FetchTune; o áudio de uma faixa do

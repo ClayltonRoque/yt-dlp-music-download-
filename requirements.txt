@@ -3,3 +3,4 @@ python-dotenv
 pytest
 fetchtune==0.3.3
 yt-dlp
+gunicorn
